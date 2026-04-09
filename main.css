@@ -1,0 +1,23 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+} 
+
+.container {
+    width: 1240px;
+    margin: 0 auto;
+}
+
+
+.ul_class {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.nav__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
